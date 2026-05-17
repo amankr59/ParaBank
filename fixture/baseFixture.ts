@@ -20,8 +20,16 @@ export const test = base.extend<MyFixtures>({
     openAccountPage: async ({ page }, use) => {
         await use(new OpenAccountPage(page));
     },
- accountAPI: async ({ page }, use) => {
-    await use(new AccountAPI(page));
+//  accountAPI: async ({ page }, use) => {
+//     await use(new AccountAPI(page));
+// },
+accountAPI: async ({ request }, use) => {
+
+    const accountAPI = new AccountAPI(request);
+
+    await accountAPI.login();
+
+    await use(accountAPI);
 },
 });
 export { expect } from '@playwright/test';
