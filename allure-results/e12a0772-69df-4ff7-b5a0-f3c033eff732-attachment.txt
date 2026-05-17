@@ -1,0 +1,2 @@
+{ id: 16119, customerId: 12212, type: 'LOAN', balance: 1000 }
+Balance: 1000
