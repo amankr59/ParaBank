@@ -1,0 +1,13 @@
+{
+  "firstName": "Aman",
+  "lastName": "Kumar",
+  "address": "Kolkata",
+  "city": "Kolkata",
+  "state": "WB",
+  "zipCode": "700001",
+  "phone": "9999999999",
+  "ssn": "123456",
+  "password": "Test@123",
+  "accountID" : "13344"
+  
+}
