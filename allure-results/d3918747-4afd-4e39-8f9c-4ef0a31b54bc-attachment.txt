@@ -1,0 +1,1 @@
+{ id: 0, customerId: 0, type: null, balance: null }
