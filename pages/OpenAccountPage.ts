@@ -1,5 +1,4 @@
 import { Page , expect } from '@playwright/test';
-
 export class OpenAccountPage {
     constructor(private page: Page) {}
 async openAccountPage() {
